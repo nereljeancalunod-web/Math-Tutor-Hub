@@ -1,0 +1,53 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // User profile and settings
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+
+      match /students/{studentId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      match /packages/{packageId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      match /lessons/{lessonId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      match /proposals/{proposalId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      match /progressReports/{reportId} {
+        allow read: if isOwner(userId) || resource.data.sharedWithParent == true;
+        allow write: if isOwner(userId);
+      }
+    }
+
+    // Public portal lookup index for student portal
+    match /portal_index/{token} {
+      allow read: if true;
+      allow write: if isAuthenticated() && (request.resource.data.tutorUid == request.auth.uid);
+      allow delete: if isAuthenticated() && (resource.data.tutorUid == request.auth.uid);
+    }
+
+    // Public progress report lookup index for parent links
+    match /progress_report_index/{token} {
+      allow read: if true;
+      allow write: if isAuthenticated() && (request.resource.data.tutorUid == request.auth.uid);
+      allow delete: if isAuthenticated() && (resource.data.tutorUid == request.auth.uid);
+    }
+  }
+}

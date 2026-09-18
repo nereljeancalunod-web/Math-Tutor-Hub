@@ -1,0 +1,232 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Tutor user profile and account configuration",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "businessName": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "settings": {
+          "type": "object",
+          "properties": {
+            "businessName": { "type": "string" },
+            "tutorName": { "type": "string" },
+            "tutorEmail": { "type": "string" },
+            "adminEmail": { "type": "string" },
+            "timezone": { "type": "string" },
+            "currency": { "type": "string" },
+            "currencyCode": { "type": "string" },
+            "autoGenerateMeet": { "type": "boolean" },
+            "defaultDuration": { "type": "number" },
+            "defaultFee": { "type": "number" },
+            "defaultHourlyRate": { "type": "number" },
+            "calendarId": { "type": "string" }
+          }
+        }
+      },
+      "required": ["userId", "email"]
+    },
+    "Student": {
+      "title": "Student",
+      "description": "Student record managed by the tutor",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerUserId": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "parentName": { "type": "string" },
+        "parentEmail": { "type": "string" },
+        "parentPhone": { "type": "string" },
+        "grade": { "type": "string" },
+        "subject": { "type": "string" },
+        "hourlyRate": { "type": "number" },
+        "country": { "type": "string" },
+        "city": { "type": "string" },
+        "timeZone": { "type": "string" },
+        "activePackageId": { "type": "string" },
+        "packageBalance": { "type": "number" },
+        "status": { "type": "string", "enum": ["ACTIVE", "INACTIVE"] },
+        "studentPortalToken": { "type": "string" },
+        "notes": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "ownerUserId", "name", "status", "studentPortalToken"]
+    },
+    "LessonPackage": {
+      "title": "LessonPackage",
+      "description": "Prepaid package of tutoring hours for a student",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerUserId": { "type": "string" },
+        "studentId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "name": { "type": "string" },
+        "totalHours": { "type": "number" },
+        "usedHours": { "type": "number" },
+        "remainingHours": { "type": "number" },
+        "hourlyRate": { "type": "number" },
+        "totalPrice": { "type": "number" },
+        "paymentStatus": { "type": "string", "enum": ["PAID", "UNPAID", "PENDING"] },
+        "purchaseDate": { "type": "string" },
+        "expiryDate": { "type": "string" },
+        "status": { "type": "string", "enum": ["ACTIVE", "DEPLETED", "EXPIRED"] },
+        "notes": { "type": "string" }
+      },
+      "required": ["id", "ownerUserId", "studentId", "totalHours", "remainingHours", "paymentStatus", "status"]
+    },
+    "Lesson": {
+      "title": "Lesson",
+      "description": "Tutoring session scheduled on the calendar",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerUserId": { "type": "string" },
+        "studentId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "title": { "type": "string" },
+        "date": { "type": "string" },
+        "startTime": { "type": "string" },
+        "endTime": { "type": "string" },
+        "duration": { "type": "number" },
+        "fee": { "type": "number" },
+        "paymentStatus": { "type": "string", "enum": ["PAID", "UNPAID", "PENDING"] },
+        "packageDeduction": { "type": "boolean" },
+        "packageId": { "type": "string" },
+        "status": { "type": "string", "enum": ["Scheduled", "Completed", "Cancelled", "Cancellation Requested"] },
+        "googleMeetUrl": { "type": "string" },
+        "calendarEventId": { "type": "string" },
+        "startUtc": { "type": "string" },
+        "endUtc": { "type": "string" },
+        "tutorTimeZone": { "type": "string" },
+        "studentTimeZone": { "type": "string" },
+        "notes": { "type": "string" },
+        "cancellationReason": { "type": "string" }
+      },
+      "required": ["id", "ownerUserId", "studentId", "date", "startTime", "duration", "status", "paymentStatus"]
+    },
+    "ScheduleProposal": {
+      "title": "ScheduleProposal",
+      "description": "Booking proposal submitted by student or tutor",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerUserId": { "type": "string" },
+        "studentId": { "type": "string" },
+        "proposedDate": { "type": "string" },
+        "proposedTime": { "type": "string" },
+        "duration": { "type": "number" },
+        "studentNotes": { "type": "string" },
+        "status": { "type": "string", "enum": ["PENDING", "ACCEPTED", "DECLINED"] },
+        "startUtc": { "type": "string" },
+        "endUtc": { "type": "string" },
+        "studentTimeZone": { "type": "string" },
+        "tutorTimeZone": { "type": "string" },
+        "submittedAt": { "type": "string" }
+      },
+      "required": ["id", "ownerUserId", "studentId", "proposedDate", "proposedTime", "duration", "status"]
+    },
+    "PortalStudentIndex": {
+      "title": "PortalStudentIndex",
+      "description": "Secure mapping and sanitized public snapshot from student portal token to student portal data",
+      "type": "object",
+      "properties": {
+        "token": { "type": "string" },
+        "tutorUid": { "type": "string" },
+        "studentId": { "type": "string" },
+        "publicSnapshot": { "type": "object" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["token", "tutorUid", "studentId"]
+    },
+    "ProgressReport": {
+      "title": "ProgressReport",
+      "description": "Academic progress report for a student covering topics, assessments, and learning plans",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerUserId": { "type": "string" },
+        "studentId": { "type": "string" },
+        "subject": { "type": "string" },
+        "periodType": { "type": "string", "enum": ["weekly", "monthly"] },
+        "periodLabel": { "type": "string" },
+        "startDate": { "type": "string" },
+        "endDate": { "type": "string" },
+        "monthYear": { "type": "string" },
+        "assessmentColumns": {
+          "type": "array"
+        },
+        "topics": {
+          "type": "array"
+        },
+        "futureTopics": {
+          "type": "array"
+        },
+        "overallAverage": { "type": "number" },
+        "parentComment": { "type": "string" },
+        "privateTeacherNotes": { "type": "string" },
+        "sharedWithParent": { "type": "boolean" },
+        "shareToken": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "ownerUserId", "studentId", "subject", "periodType", "periodLabel", "topics"]
+    },
+    "ProgressReportIndex": {
+      "title": "ProgressReportIndex",
+      "description": "Secure mapping and sanitized public snapshot from report share token for instant parent viewing",
+      "type": "object",
+      "properties": {
+        "token": { "type": "string" },
+        "tutorUid": { "type": "string" },
+        "studentId": { "type": "string" },
+        "reportId": { "type": "string" },
+        "isShared": { "type": "boolean" },
+        "publicSnapshot": { "type": "object" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["token", "tutorUid", "studentId", "reportId"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Tutor profile and preferences"
+    },
+    "/users/{userId}/students/{studentId}": {
+      "schema": "Student",
+      "description": "Tutor student records"
+    },
+    "/users/{userId}/packages/{packageId}": {
+      "schema": "LessonPackage",
+      "description": "Lesson packages"
+    },
+    "/users/{userId}/lessons/{lessonId}": {
+      "schema": "Lesson",
+      "description": "Scheduled lessons"
+    },
+    "/users/{userId}/proposals/{proposalId}": {
+      "schema": "ScheduleProposal",
+      "description": "Schedule proposals"
+    },
+    "/users/{userId}/progressReports/{reportId}": {
+      "schema": "ProgressReport",
+      "description": "Student progress reports"
+    },
+    "/portal_index/{token}": {
+      "schema": "PortalStudentIndex",
+      "description": "Index for student portal access"
+    },
+    "/progress_report_index/{token}": {
+      "schema": "ProgressReportIndex",
+      "description": "Index for public parent report links"
+    }
+  }
+}

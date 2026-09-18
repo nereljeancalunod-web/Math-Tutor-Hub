@@ -1,0 +1,1826 @@
+{
+  "users": [
+    {
+      "userId": "usr_949f306083534d63",
+      "name": "Teacher Nerel",
+      "email": "nereljeancalunod@gmail.com",
+      "businessName": "Engr. Nerel's Academy",
+      "passwordHash": "29de02a864fce8b6fbfc13704373e722ec0f6339f35ea2afa1cb80c3f773a25f81ed9d9d3f58e9a01488749e21b668b0b4cacbcbc2d198761564635660c1c946",
+      "salt": "548aed343f7889111b2095e2cb1ecd80",
+      "createdAt": "2026-09-12T11:00:43.222Z"
+    },
+    {
+      "userId": "test-user",
+      "name": "Test Tutor",
+      "email": "test@example.com",
+      "businessName": "Test Tutor's Math Tutoring",
+      "passwordHash": "83adfc1137f5365983022b5b55dbeba8c6254e4dc90a9d8944be8faa8c513d114d520ffdfe8c8f3b4fcc7eaedeffa26c72cfff0f56aa7a25ed35ead519931e12",
+      "salt": "f5ff653d4a0033491205807216d45800",
+      "createdAt": "2026-09-12T11:53:49.846Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "d8d82308b31af7b7d29cd991792c45954eab4e712daf3bc3ffda55612196cece",
+      "userId": "usr_949f306083534d63",
+      "createdAt": "2026-09-12T11:00:43.222Z",
+      "expiresAt": "2026-10-12T11:00:43.222Z"
+    },
+    {
+      "token": "test-token",
+      "userId": "test-user",
+      "createdAt": "2026-09-12T11:53:49.846Z",
+      "expiresAt": "2026-10-12T11:53:49.846Z"
+    },
+    {
+      "token": "sess_usr_949f306083534d63_1789732981190",
+      "userId": "usr_949f306083534d63",
+      "createdAt": "2026-09-18T12:03:01.190Z",
+      "expiresAt": "2026-10-18T12:03:01.190Z"
+    },
+    {
+      "token": "0ed2bca611307305e0e1a9ec66e040c71cadd3353587e8378b54f9d81c49807e",
+      "userId": "usr_949f306083534d63",
+      "createdAt": "2026-09-18T12:27:27.548Z",
+      "expiresAt": "2026-10-18T12:27:27.548Z"
+    },
+    {
+      "token": "8ee7d54585eec89f927c6b2364451c21beb0bb012a451677df863bb8f37d48a9",
+      "userId": "test-user",
+      "createdAt": "2026-09-18T12:27:37.845Z",
+      "expiresAt": "2026-10-18T12:27:37.845Z"
+    },
+    {
+      "token": "2ccd619416a10d160011fe9c7548f2e13324e6108f4ea1a8d3e36049ce58a757",
+      "userId": "test-user",
+      "createdAt": "2026-09-18T12:27:41.659Z",
+      "expiresAt": "2026-10-18T12:27:41.659Z"
+    },
+    {
+      "token": "1e5c40c563225d1a76762a11247687761b4728f6f3d52aaf5176aa08e244c80c",
+      "userId": "usr_949f306083534d63",
+      "createdAt": "2026-09-18T12:27:50.156Z",
+      "expiresAt": "2026-10-18T12:27:50.156Z"
+    },
+    {
+      "token": "b565acffffeb8fba9dc5592eb53f5ca59ecc1012b6a6b6d0c63f133768c7bd57",
+      "userId": "usr_949f306083534d63",
+      "createdAt": "2026-09-18T12:27:57.113Z",
+      "expiresAt": "2026-10-18T12:27:57.113Z"
+    },
+    {
+      "token": "884830a429df078009eb2ec452d21bb33578d8dc6c4a026c71ccf3f1496d29c0",
+      "userId": "usr_949f306083534d63",
+      "createdAt": "2026-09-18T12:28:01.491Z",
+      "expiresAt": "2026-10-18T12:28:01.491Z"
+    }
+  ],
+  "resetTokens": [],
+  "students": [
+    {
+      "id": "STU-1788054131305",
+      "name": "Vince",
+      "email": "",
+      "grade": "Grade 9",
+      "subject": "Mathematics",
+      "subjects": [
+        "Mathematics"
+      ],
+      "notes": "",
+      "portalToken": "6293cf1701c2cc40",
+      "status": "Active",
+      "country": "United Arab Emirates",
+      "countryCode": "AE",
+      "city": "Dubai",
+      "timeZone": "Asia/Dubai",
+      "createdAt": "2026-08-30T01:42:11.305Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "STU-1788956535190",
+      "name": "Kelly",
+      "email": "",
+      "grade": "Grade 11 - ABM",
+      "subject": "Mathematics",
+      "subjects": [
+        "Mathematics"
+      ],
+      "notes": "FOR EXAM",
+      "portalToken": "0e36e90fe4238108",
+      "status": "Active",
+      "country": "United States",
+      "countryCode": "US",
+      "city": "New York",
+      "timeZone": "America/New_York",
+      "createdAt": "2026-09-09T12:22:15.190Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "STU-1789132492850",
+      "name": "Dodong",
+      "email": "",
+      "grade": "Custom Level",
+      "subject": "Mathematics",
+      "subjects": [
+        "Mathematics"
+      ],
+      "notes": "",
+      "portalToken": "ee5582336e20153e",
+      "status": "Active",
+      "country": "Philippines",
+      "countryCode": "PH",
+      "city": "Manila",
+      "timeZone": "Asia/Manila",
+      "createdAt": "2026-09-11T13:14:52.850Z",
+      "ownerUserId": "usr_949f306083534d63"
+    }
+  ],
+  "packages": [
+    {
+      "id": "PKG-1788054375429",
+      "studentId": "STU-1788054131305",
+      "packageName": "10-Hour Math Package",
+      "totalHours": 10,
+      "usedHours": 10,
+      "remainingHours": 0,
+      "price": 2699,
+      "discount": 351,
+      "paymentStatus": "PAID",
+      "purchaseDate": "2026-08-29",
+      "status": "Completed",
+      "notes": "BPI",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "PKG-1788054193189",
+      "studentId": "STU-1788054131305",
+      "packageName": "5-Hour Math Package",
+      "totalHours": 5,
+      "usedHours": 5,
+      "remainingHours": 0,
+      "price": 1259.1,
+      "discount": 101,
+      "paymentStatus": "PAID",
+      "purchaseDate": "2026-08-23",
+      "status": "Completed",
+      "notes": "PayPal",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "PKG-1789211041009",
+      "studentId": "STU-1788054131305",
+      "packageName": "10-Hour Math Package",
+      "totalHours": 10,
+      "usedHours": 1,
+      "remainingHours": 9,
+      "price": 2699,
+      "discount": 351,
+      "paymentStatus": "PAID",
+      "purchaseDate": "2026-09-12",
+      "status": "Active",
+      "notes": "BPI",
+      "ownerUserId": "usr_949f306083534d63"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "LES-1788054497740",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054497740",
+      "title": "Mathematics",
+      "date": "2026-09-12",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054375429",
+      "googleMeetUrl": "https://meet.google.com/mst-kasi-biw",
+      "startUtc": "2026-09-12T13:00:00.000Z",
+      "endUtc": "2026-09-12T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:48:17.740Z",
+      "updatedAt": "2026-09-12T10:58:44.995Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-09-12T10:58:44.995Z"
+    },
+    {
+      "id": "LES-1788054491108",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054491108",
+      "title": "Mathematics",
+      "date": "2026-09-10",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054375429",
+      "googleMeetUrl": "https://meet.google.com/mst-kasi-biw",
+      "startUtc": "2026-09-10T13:00:00.000Z",
+      "endUtc": "2026-09-10T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:48:11.108Z",
+      "updatedAt": "2026-09-10T15:52:28.432Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-09-10T12:28:09.346Z"
+    },
+    {
+      "id": "LES-1788054487258",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054487258",
+      "title": "Mathematics",
+      "date": "2026-09-09",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054375429",
+      "googleMeetUrl": "https://meet.google.com/mst-kasi-biw",
+      "startUtc": "2026-09-09T13:00:00.000Z",
+      "endUtc": "2026-09-09T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:48:07.259Z",
+      "updatedAt": "2026-09-10T15:52:26.190Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-09-09T14:11:23.998Z"
+    },
+    {
+      "id": "LES-1788054483282",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054483282",
+      "title": "Mathematics",
+      "date": "2026-09-08",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054375429",
+      "googleMeetUrl": "https://meet.google.com/mst-kasi-biw",
+      "startUtc": "2026-09-08T13:00:00.000Z",
+      "endUtc": "2026-09-08T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:48:03.283Z",
+      "updatedAt": "2026-09-10T15:52:25.643Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-09-09T11:02:07.536Z"
+    },
+    {
+      "id": "LES-1788054479503",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054479503",
+      "title": "Mathematics",
+      "date": "2026-09-07",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054375429",
+      "googleMeetUrl": "https://meet.google.com/mst-kasi-biw",
+      "startUtc": "2026-09-07T13:00:00.000Z",
+      "endUtc": "2026-09-07T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:47:59.503Z",
+      "updatedAt": "2026-09-10T15:52:25.185Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-09-07T16:48:46.326Z"
+    },
+    {
+      "id": "LES-1788054474147",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054474147",
+      "title": "Mathematics",
+      "date": "2026-09-12",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054375429",
+      "googleMeetUrl": "https://meet.google.com/mst-kasi-biw",
+      "startUtc": "2026-09-12T13:00:00.000Z",
+      "endUtc": "2026-09-12T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:47:54.148Z",
+      "updatedAt": "2026-09-12T10:58:46.688Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-09-12T10:58:46.688Z"
+    },
+    {
+      "id": "LES-1788054469474",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054469474",
+      "title": "Mathematics",
+      "date": "2026-09-03",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054375429",
+      "googleMeetUrl": "https://meet.google.com/mst-kasi-biw",
+      "startUtc": "2026-09-03T13:00:00.000Z",
+      "endUtc": "2026-09-03T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:47:49.474Z",
+      "updatedAt": "2026-09-07T07:39:48.544Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-09-07T07:39:48.544Z"
+    },
+    {
+      "id": "LES-1788054462468",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054462468",
+      "title": "Mathematics",
+      "date": "2026-09-02",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054375429",
+      "googleMeetUrl": "https://meet.google.com/mst-kasi-biw",
+      "startUtc": "2026-09-02T13:00:00.000Z",
+      "endUtc": "2026-09-02T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:47:42.469Z",
+      "updatedAt": "2026-09-07T07:39:48.019Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-09-07T07:39:48.019Z"
+    },
+    {
+      "id": "LES-1788054455719",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054455719",
+      "title": "Mathematics",
+      "date": "2026-09-01",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054375429",
+      "googleMeetUrl": "https://meet.google.com/mst-kasi-biw",
+      "startUtc": "2026-09-01T13:00:00.000Z",
+      "endUtc": "2026-09-01T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:47:35.720Z",
+      "updatedAt": "2026-09-07T07:39:47.222Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-09-07T07:39:47.222Z"
+    },
+    {
+      "id": "LES-1788054416830",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054416830",
+      "title": "Mathematics",
+      "date": "2026-08-31",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054375429",
+      "googleMeetUrl": "https://meet.google.com/mst-kasi-biw",
+      "startUtc": "2026-08-31T13:00:00.000Z",
+      "endUtc": "2026-08-31T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:46:56.831Z",
+      "updatedAt": "2026-08-30T01:46:56.831Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-08-30T01:46:56.831Z"
+    },
+    {
+      "id": "LES-1788054329417",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054329417",
+      "title": "Mathematics",
+      "date": "2026-08-29",
+      "startTime": "15:00",
+      "duration": 2,
+      "fee": 598,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054193189",
+      "googleMeetUrl": "",
+      "startUtc": "2026-08-29T07:00:00.000Z",
+      "endUtc": "2026-08-29T09:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:45:29.418Z",
+      "updatedAt": "2026-08-30T01:45:29.418Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-08-30T01:45:29.418Z"
+    },
+    {
+      "id": "LES-1788054310646",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054310646",
+      "title": "Mathematics",
+      "date": "2026-08-27",
+      "startTime": "15:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054193189",
+      "googleMeetUrl": "",
+      "startUtc": "2026-08-27T07:00:00.000Z",
+      "endUtc": "2026-08-27T08:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:45:10.647Z",
+      "updatedAt": "2026-08-30T01:45:10.647Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-08-30T01:45:10.647Z"
+    },
+    {
+      "id": "LES-1788054305394",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054305394",
+      "title": "Mathematics",
+      "date": "2026-08-26",
+      "startTime": "15:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054193189",
+      "googleMeetUrl": "",
+      "startUtc": "2026-08-26T07:00:00.000Z",
+      "endUtc": "2026-08-26T08:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:45:05.394Z",
+      "updatedAt": "2026-08-30T01:45:05.394Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-08-30T01:45:05.394Z"
+    },
+    {
+      "id": "LES-1788054287288",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054287288",
+      "title": "Mathematics",
+      "date": "2026-08-24",
+      "startTime": "15:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1788054193189",
+      "googleMeetUrl": "",
+      "startUtc": "2026-08-24T07:00:00.000Z",
+      "endUtc": "2026-08-24T08:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:44:47.289Z",
+      "updatedAt": "2026-08-30T01:44:47.289Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-08-30T01:44:47.289Z"
+    },
+    {
+      "id": "LES-1788054222290",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1788054222290",
+      "title": "Mathematics",
+      "date": "2026-08-23",
+      "startTime": "19:00",
+      "duration": 1,
+      "fee": 0,
+      "paymentStatus": "PAID",
+      "packageDeduction": false,
+      "googleMeetUrl": "",
+      "startUtc": "2026-08-23T11:00:00.000Z",
+      "endUtc": "2026-08-23T12:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-08-30T01:43:42.291Z",
+      "updatedAt": "2026-08-30T01:44:19.311Z",
+      "ownerUserId": "usr_949f306083534d63",
+      "completedAt": "2026-08-30T01:44:19.311Z"
+    },
+    {
+      "id": "LES-1789212224967-1",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1789212224967_0",
+      "title": "Mathematics",
+      "date": "2026-09-14",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1789211041009",
+      "googleMeetUrl": "https://meet.google.com/grw-ijqr-cux",
+      "startUtc": "2026-09-14T13:00:00.000Z",
+      "endUtc": "2026-09-14T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Completed",
+      "notes": "",
+      "createdAt": "2026-09-12T11:23:44.967Z",
+      "updatedAt": "2026-09-14T14:46:38.980Z",
+      "completedAt": "2026-09-14T14:46:38.980Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "LES-1789212224968-2",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1789212224967_1",
+      "title": "Mathematics",
+      "date": "2026-09-15",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1789211041009",
+      "googleMeetUrl": "https://meet.google.com/grw-ijqr-cux",
+      "startUtc": "2026-09-15T13:00:00.000Z",
+      "endUtc": "2026-09-15T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Scheduled",
+      "notes": "",
+      "createdAt": "2026-09-12T11:23:44.967Z",
+      "updatedAt": "2026-09-12T11:23:44.967Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "LES-1789212224968-3",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1789212224967_2",
+      "title": "Mathematics",
+      "date": "2026-09-16",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1789211041009",
+      "googleMeetUrl": "https://meet.google.com/grw-ijqr-cux",
+      "startUtc": "2026-09-16T13:00:00.000Z",
+      "endUtc": "2026-09-16T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Scheduled",
+      "notes": "",
+      "createdAt": "2026-09-12T11:23:44.967Z",
+      "updatedAt": "2026-09-12T11:23:44.967Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "LES-1789212224968-4",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1789212224967_3",
+      "title": "Mathematics",
+      "date": "2026-09-17",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1789211041009",
+      "googleMeetUrl": "https://meet.google.com/grw-ijqr-cux",
+      "startUtc": "2026-09-17T13:00:00.000Z",
+      "endUtc": "2026-09-17T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Scheduled",
+      "notes": "",
+      "createdAt": "2026-09-12T11:23:44.967Z",
+      "updatedAt": "2026-09-12T11:23:44.967Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "LES-1789212273424-1",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1789212273424_0",
+      "title": "Mathematics",
+      "date": "2026-09-19",
+      "startTime": "15:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1789211041009",
+      "googleMeetUrl": "https://meet.google.com/grw-ijqr-cux",
+      "startUtc": "2026-09-19T07:00:00.000Z",
+      "endUtc": "2026-09-19T08:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Scheduled",
+      "notes": "",
+      "createdAt": "2026-09-12T11:24:33.424Z",
+      "updatedAt": "2026-09-12T11:24:33.424Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "LES-1789212273425-2",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1789212273424_1",
+      "title": "Mathematics",
+      "date": "2026-09-26",
+      "startTime": "15:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1789211041009",
+      "googleMeetUrl": "https://meet.google.com/grw-ijqr-cux",
+      "startUtc": "2026-09-26T07:00:00.000Z",
+      "endUtc": "2026-09-26T08:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Scheduled",
+      "notes": "",
+      "createdAt": "2026-09-12T11:24:33.424Z",
+      "updatedAt": "2026-09-12T11:24:33.424Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "LES-1789212295311-1",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1789212295311_0",
+      "title": "Mathematics",
+      "date": "2026-09-21",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1789211041009",
+      "googleMeetUrl": "https://meet.google.com/grw-ijqr-cux",
+      "startUtc": "2026-09-21T13:00:00.000Z",
+      "endUtc": "2026-09-21T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Scheduled",
+      "notes": "",
+      "createdAt": "2026-09-12T11:24:55.311Z",
+      "updatedAt": "2026-09-12T11:24:55.311Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "LES-1789212295312-2",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1789212295311_1",
+      "title": "Mathematics",
+      "date": "2026-09-22",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1789211041009",
+      "googleMeetUrl": "https://meet.google.com/grw-ijqr-cux",
+      "startUtc": "2026-09-22T13:00:00.000Z",
+      "endUtc": "2026-09-22T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Scheduled",
+      "notes": "",
+      "createdAt": "2026-09-12T11:24:55.311Z",
+      "updatedAt": "2026-09-12T11:24:55.311Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "LES-1789212295313-3",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1789212295311_2",
+      "title": "Mathematics",
+      "date": "2026-09-23",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1789211041009",
+      "googleMeetUrl": "https://meet.google.com/grw-ijqr-cux",
+      "startUtc": "2026-09-23T13:00:00.000Z",
+      "endUtc": "2026-09-23T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Scheduled",
+      "notes": "",
+      "createdAt": "2026-09-12T11:24:55.311Z",
+      "updatedAt": "2026-09-12T11:24:55.311Z",
+      "ownerUserId": "usr_949f306083534d63"
+    },
+    {
+      "id": "LES-1789212295313-4",
+      "studentId": "STU-1788054131305",
+      "calendarEventId": "local_cal_1789212295311_3",
+      "title": "Mathematics",
+      "date": "2026-09-24",
+      "startTime": "21:00",
+      "duration": 1,
+      "fee": 299,
+      "paymentStatus": "PAID",
+      "packageDeduction": true,
+      "packageId": "PKG-1789211041009",
+      "googleMeetUrl": "https://meet.google.com/grw-ijqr-cux",
+      "startUtc": "2026-09-24T13:00:00.000Z",
+      "endUtc": "2026-09-24T14:00:00.000Z",
+      "tutorTimeZone": "Asia/Manila",
+      "studentTimeZone": "Asia/Dubai",
+      "status": "Scheduled",
+      "notes": "",
+      "createdAt": "2026-09-12T11:24:55.311Z",
+      "updatedAt": "2026-09-12T11:24:55.311Z",
+      "ownerUserId": "usr_949f306083534d63"
+    }
+  ],
+  "proposals": [],
+  "progressReports": [
+    {
+      "id": "REP-MTU0UBZ7-715",
+      "ownerUserId": "usr_949f306083534d63",
+      "studentId": "STU-1788054131305",
+      "subject": "Mathematics",
+      "periodType": "weekly",
+      "periodLabel": "Sep 7–12, 2026",
+      "startDate": "2026-09-07",
+      "endDate": "2026-09-12",
+      "numberOfClasses": 5,
+      "assessmentColumns": [
+        {
+          "id": "col_1",
+          "name": "Exam 1"
+        },
+        {
+          "id": "col_2",
+          "name": "Exam 2"
+        },
+        {
+          "id": "col_3_1788954039944",
+          "name": "Exam 3"
+        },
+        {
+          "id": "col_4_1789059382824",
+          "name": "Exam 4"
+        }
+      ],
+      "topics": [
+        {
+          "id": "TOP-MTU0VW29-515",
+          "topicName": "Calculating With Powers",
+          "assessments": [
+            {
+              "id": "ASM-MTU0VW29-871",
+              "name": "Exam 1",
+              "percentage": 94,
+              "score": 94
+            },
+            {
+              "id": "ASM-MTU0VW29-316",
+              "name": "Exam 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTU11NK8-516",
+              "name": "Exam 3",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTVRRIND-217",
+              "name": "Exam 4",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 94
+        },
+        {
+          "id": "TOP-MTU0XRHV-159",
+          "topicName": "Significant Figures and Estimation",
+          "assessments": [
+            {
+              "id": "ASM-MTU0XRHV-923",
+              "name": "Exam 1",
+              "percentage": 40,
+              "score": 40
+            },
+            {
+              "id": "ASM-MTU0XRHV-348",
+              "name": "Exam 2",
+              "percentage": 36,
+              "score": 36
+            },
+            {
+              "id": "ASM-MTU11NK8-440",
+              "name": "Exam 3",
+              "percentage": 70,
+              "score": 70
+            },
+            {
+              "id": "ASM-MTVRRIND-195",
+              "name": "Exam 4",
+              "percentage": 65,
+              "score": 65
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 52.8
+        },
+        {
+          "id": "TOP-MTU25UWV-766",
+          "topicName": "Indices Fractions Operations",
+          "assessments": [
+            {
+              "id": "ASM-MTU25UWV-113",
+              "name": "Exam 1",
+              "percentage": 92,
+              "score": 92
+            },
+            {
+              "id": "ASM-MTU25UWV-230",
+              "name": "Exam 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTU25UWV-885",
+              "name": "Exam 3",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTVRRIND-182",
+              "name": "Exam 4",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 92
+        },
+        {
+          "id": "TOP-MTVQJ6C2-417",
+          "topicName": "Metric Prefixes & Unit Conversion",
+          "assessments": [
+            {
+              "id": "ASM-MTVQJ6C2-825",
+              "name": "Exam 1",
+              "percentage": 79,
+              "score": 79
+            },
+            {
+              "id": "ASM-MTVQJ6C2-486",
+              "name": "Exam 2",
+              "percentage": 20,
+              "score": 20
+            },
+            {
+              "id": "ASM-MTVQJ6C2-174",
+              "name": "Exam 3",
+              "percentage": 85,
+              "score": 85
+            },
+            {
+              "id": "ASM-MTVRRIND-965",
+              "name": "Exam 4",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 61.3
+        },
+        {
+          "id": "TOP-MTVQKW7D-457",
+          "topicName": "Applying Powers of 10 & Problem Solving",
+          "assessments": [
+            {
+              "id": "ASM-MTVQKW7D-947",
+              "name": "Exam 1",
+              "percentage": 40,
+              "score": 40
+            },
+            {
+              "id": "ASM-MTVQKW7D-513",
+              "name": "Exam 2",
+              "percentage": 70,
+              "score": 70
+            },
+            {
+              "id": "ASM-MTVQKW7D-200",
+              "name": "Exam 3",
+              "percentage": 75,
+              "score": 75
+            },
+            {
+              "id": "ASM-MTVRRIND-501",
+              "name": "Exam 4",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 61.7
+        },
+        {
+          "id": "TOP-MTVRQI1P-162",
+          "topicName": "Ratio and Proportion",
+          "assessments": [
+            {
+              "id": "ASM-MTVRQI1P-255",
+              "name": "Exam 1",
+              "percentage": 44,
+              "score": 44
+            },
+            {
+              "id": "ASM-MTVRQI1P-944",
+              "name": "Exam 2",
+              "percentage": 83,
+              "score": 83
+            },
+            {
+              "id": "ASM-MTVRQI1P-212",
+              "name": "Exam 3",
+              "percentage": 100,
+              "score": 100
+            },
+            {
+              "id": "ASM-MTVRRIND-403",
+              "name": "Exam 4",
+              "percentage": 0
+            }
+          ],
+          "status": "Completed",
+          "averagePercentage": 75.7
+        },
+        {
+          "id": "TOP-MTVRS6AO-338",
+          "topicName": "Simplifying Algebraic Expressions",
+          "assessments": [
+            {
+              "id": "ASM-MTVRS6AO-869",
+              "name": "Exam 1",
+              "percentage": 40,
+              "score": 40
+            },
+            {
+              "id": "ASM-MTVRS6AO-888",
+              "name": "Exam 2",
+              "percentage": 60,
+              "score": 60
+            },
+            {
+              "id": "ASM-MTVRS6AO-851",
+              "name": "Exam 3",
+              "percentage": 50,
+              "score": 50
+            },
+            {
+              "id": "ASM-MTVRS6AO-644",
+              "name": "Exam 4",
+              "percentage": 72,
+              "score": 72
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 55.5
+        },
+        {
+          "id": "TOP-MU14C4EX-692",
+          "topicName": "Simplifying and Solving Linear Equations",
+          "assessments": [
+            {
+              "id": "ASM-MU14C4EX-542",
+              "name": "Exam 1",
+              "percentage": 25,
+              "score": 25
+            },
+            {
+              "id": "ASM-MU14C4EX-920",
+              "name": "Exam 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MU14C4EX-166",
+              "name": "Exam 3",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MU14C4EX-952",
+              "name": "Exam 4",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 25
+        },
+        {
+          "id": "TOP-MU14C4W3-902",
+          "topicName": "Expanding Brackets",
+          "assessments": [
+            {
+              "id": "ASM-MU14C4W3-239",
+              "name": "Exam 1",
+              "percentage": 67,
+              "score": 67
+            },
+            {
+              "id": "ASM-MU14C4W3-173",
+              "name": "Exam 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MU14C4W3-603",
+              "name": "Exam 3",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MU14C4W3-961",
+              "name": "Exam 4",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 67
+        },
+        {
+          "id": "TOP-MU14F5H7-394",
+          "topicName": "Indices Operations",
+          "assessments": [
+            {
+              "id": "ASM-MU14F5H7-702",
+              "name": "Exam 1",
+              "percentage": 63,
+              "score": 63
+            },
+            {
+              "id": "ASM-MU14F5H7-318",
+              "name": "Exam 2",
+              "percentage": 84,
+              "score": 84
+            },
+            {
+              "id": "ASM-MU14F5H7-670",
+              "name": "Exam 3",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MU14F5H7-190",
+              "name": "Exam 4",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 73.5
+        },
+        {
+          "id": "TOP-MU14IUVQ-131",
+          "topicName": " Algebraic Fractions",
+          "assessments": [
+            {
+              "id": "ASM-MU14IUVQ-135",
+              "name": "Exam 1",
+              "percentage": 60,
+              "score": 60
+            },
+            {
+              "id": "ASM-MU14IUVQ-690",
+              "name": "Exam 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MU14IUVQ-154",
+              "name": "Exam 3",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MU14IUVQ-593",
+              "name": "Exam 4",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 60
+        }
+      ],
+      "futureTopics": [],
+      "sharedWithParent": true,
+      "shareToken": "pr_77633fad3c279dc10ea5e8e207a4c6efaaeb",
+      "sharedAt": "2026-09-09T11:34:58.339Z",
+      "createdAt": "2026-09-09T11:34:58.339Z",
+      "updatedAt": "2026-09-14T10:55:05.653Z",
+      "overallAverage": 65.3,
+      "quickParentNote": "Strong progress is evident in Calculating With Powers and Indices Fractions Operations, while Significant Figures and Estimation and Simplifying and Solving Linear Equations remains our focus for continued practice."
+    },
+    {
+      "id": "REP-MTIMS9RR-544",
+      "ownerUserId": "usr_949f306083534d63",
+      "studentId": "STU-1788054131305",
+      "subject": "Mathematics",
+      "periodType": "weekly",
+      "periodLabel": "Aug 31 – Sep 5, 2026",
+      "startDate": "2026-08-31",
+      "endDate": "2026-09-05",
+      "numberOfClasses": 5,
+      "assessmentColumns": [
+        {
+          "id": "col_1",
+          "name": "Exam 1"
+        },
+        {
+          "id": "col_2",
+          "name": "Exam 2"
+        },
+        {
+          "id": "col_3_1788626335067",
+          "name": "Exam 3"
+        }
+      ],
+      "topics": [
+        {
+          "id": "TOP-MTIMPGSZ-673",
+          "topicName": "Powers of 10 & Place Value",
+          "assessments": [
+            {
+              "id": "ASM-MTIMPGSZ-709",
+              "name": "Exam 1",
+              "percentage": 100,
+              "score": 100
+            },
+            {
+              "id": "ASM-MTIMPGSZ-408",
+              "name": "Exam 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTOLXSV0-142",
+              "name": "Exam 3",
+              "percentage": 0
+            }
+          ],
+          "status": "Completed",
+          "averagePercentage": 100
+        },
+        {
+          "id": "TOP-MTIMPU15-737",
+          "topicName": "Metric Prefixes & Unit Conversion",
+          "assessments": [
+            {
+              "id": "ASM-MTIMPU15-710",
+              "name": "Exam 1",
+              "percentage": 79,
+              "score": 79
+            },
+            {
+              "id": "ASM-MTIMPU15-167",
+              "name": "Exam 2",
+              "percentage": 20,
+              "score": 20
+            },
+            {
+              "id": "ASM-MTOLXSV0-928",
+              "name": "Exam 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 49.5
+        },
+        {
+          "id": "TOP-MTIMPUOV-966",
+          "topicName": "Applying Powers of 10 & Problem Solving",
+          "assessments": [
+            {
+              "id": "ASM-MTIMPUOW-406",
+              "name": "Exam 1",
+              "percentage": 40,
+              "score": 40
+            },
+            {
+              "id": "ASM-MTIMPUOW-262",
+              "name": "Exam 2",
+              "percentage": 70,
+              "score": 70
+            },
+            {
+              "id": "ASM-MTOLXSV0-612",
+              "name": "Exam 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 55
+        },
+        {
+          "id": "TOP-MTIMQURF-459",
+          "topicName": "Plotting Linear Equations",
+          "assessments": [
+            {
+              "id": "ASM-MTIMQURF-715",
+              "name": "Exam 1",
+              "percentage": 20,
+              "score": 20
+            },
+            {
+              "id": "ASM-MTIMQURF-450",
+              "name": "Exam 2",
+              "percentage": 90,
+              "score": 90
+            },
+            {
+              "id": "ASM-MTOLXSV0-758",
+              "name": "Exam 3",
+              "percentage": 87,
+              "score": 87
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 65.7
+        },
+        {
+          "id": "TOP-MTOKO4U2-251",
+          "topicName": "Prime Numbers ",
+          "assessments": [
+            {
+              "id": "ASM-MTOKO4U2-815",
+              "name": "Exam 1",
+              "percentage": 55,
+              "score": 55
+            },
+            {
+              "id": "ASM-MTOKO4U2-658",
+              "name": "Exam 2",
+              "percentage": 67,
+              "score": 67
+            },
+            {
+              "id": "ASM-MTOLXSV0-239",
+              "name": "Exam 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 61
+        },
+        {
+          "id": "TOP-MTOKO5A5-817",
+          "topicName": "Significant Figures and Estimation",
+          "assessments": [
+            {
+              "id": "ASM-MTOKO5A5-419",
+              "name": "Exam 1",
+              "percentage": 40,
+              "score": 40
+            },
+            {
+              "id": "ASM-MTOKO5A5-299",
+              "name": "Exam 2",
+              "percentage": 36,
+              "score": 36
+            },
+            {
+              "id": "ASM-MTOLXSV0-428",
+              "name": "Exam 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 38
+        },
+        {
+          "id": "TOP-MTOKO5PS-810",
+          "topicName": "Ratio and Proportion",
+          "assessments": [
+            {
+              "id": "ASM-MTOKO5PS-799",
+              "name": "Exam 1",
+              "percentage": 44,
+              "score": 44
+            },
+            {
+              "id": "ASM-MTOKO5PS-764",
+              "name": "Exam 2",
+              "percentage": 83,
+              "score": 83
+            },
+            {
+              "id": "ASM-MTOLXSV0-332",
+              "name": "Exam 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 63.5
+        }
+      ],
+      "futureTopics": [],
+      "overallAverage": 61.8,
+      "quickParentNote": "Strong progress is evident in Powers of 10 & Place Value and Plotting Linear Equations, while Metric Prefixes & Unit Conversion and Prime Numbers remains our focus for continued practice.",
+      "sharedWithParent": true,
+      "shareToken": "pr_718b1330b1595c0e3b9fbdaceed993de89f1",
+      "sharedAt": "2026-09-01T12:15:59.607Z",
+      "createdAt": "2026-09-01T12:15:59.607Z",
+      "updatedAt": "2026-09-05T16:47:21.627Z"
+    },
+    {
+      "id": "REP-MTF5UV0E-855",
+      "ownerUserId": "usr_949f306083534d63",
+      "studentId": "STU-1788054131305",
+      "subject": "Mathematics",
+      "periodType": "weekly",
+      "periodLabel": "Aug 23–29, 2026",
+      "startDate": "2026-08-23",
+      "endDate": "2026-08-29",
+      "numberOfClasses": 5,
+      "assessmentColumns": [
+        {
+          "id": "col_1",
+          "name": "Test 1"
+        },
+        {
+          "id": "col_2",
+          "name": "Test 2"
+        },
+        {
+          "id": "col_3_1788264286049",
+          "name": "Test 3"
+        }
+      ],
+      "topics": [
+        {
+          "id": "TOP-MTF5LN67-181",
+          "topicName": "Number Sense and Comparing Fractions/Decimals",
+          "assessments": [
+            {
+              "id": "ASM-MTF5LN67-520",
+              "name": "Test 1",
+              "percentage": 73,
+              "score": 73
+            },
+            {
+              "id": "ASM-MTF5LN67-841",
+              "name": "Test 2",
+              "percentage": 100,
+              "score": 100
+            },
+            {
+              "id": "ASM-MTIMDU1T-839",
+              "name": "Test 3",
+              "percentage": 0
+            }
+          ],
+          "status": "Completed",
+          "averagePercentage": 86.5
+        },
+        {
+          "id": "TOP-MTF5NJ0X-135",
+          "topicName": "Fractions, Decimals and Percentages Conversions",
+          "assessments": [
+            {
+              "id": "ASM-MTF5NJ0X-217",
+              "name": "Test 1",
+              "percentage": 76,
+              "score": 76
+            },
+            {
+              "id": "ASM-MTF5NJ0X-745",
+              "name": "Test 2",
+              "percentage": 95,
+              "score": 95
+            },
+            {
+              "id": "ASM-MTIMDU1T-795",
+              "name": "Test 3",
+              "percentage": 100,
+              "score": 100
+            }
+          ],
+          "status": "Completed",
+          "averagePercentage": 90.3
+        },
+        {
+          "id": "TOP-MTF5O0OV-104",
+          "topicName": "Percentage Discounts",
+          "assessments": [
+            {
+              "id": "ASM-MTF5O0OV-157",
+              "name": "Test 1",
+              "percentage": 46,
+              "score": 46
+            },
+            {
+              "id": "ASM-MTF5O0OV-409",
+              "name": "Test 2",
+              "percentage": 75,
+              "score": 75
+            },
+            {
+              "id": "ASM-MTIMDU1T-334",
+              "name": "Test 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 60.5
+        },
+        {
+          "id": "TOP-MTF5ONU9-799",
+          "topicName": "Pythagoras’ Theorem",
+          "assessments": [
+            {
+              "id": "ASM-MTF5ONU9-785",
+              "name": "Test 1",
+              "percentage": 100,
+              "score": 100
+            },
+            {
+              "id": "ASM-MTF5ONU9-927",
+              "name": "Test 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTIMDU1T-138",
+              "name": "Test 3",
+              "percentage": 0
+            }
+          ],
+          "status": "Completed",
+          "averagePercentage": 100
+        },
+        {
+          "id": "TOP-MTF5QTKC-754",
+          "topicName": "Addition and Subtraction of Integers",
+          "assessments": [
+            {
+              "id": "ASM-MTF5QTKC-759",
+              "name": "Test 1",
+              "percentage": 50,
+              "score": 50
+            },
+            {
+              "id": "ASM-MTF5QTKC-854",
+              "name": "Test 2",
+              "percentage": 50,
+              "score": 50
+            },
+            {
+              "id": "ASM-MTIMDU1T-500",
+              "name": "Test 3",
+              "percentage": 80,
+              "score": 80
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 60
+        },
+        {
+          "id": "TOP-MTF5QUQK-860",
+          "topicName": "Simplifying Algebraic Expressions",
+          "assessments": [
+            {
+              "id": "ASM-MTF5QUQK-828",
+              "name": "Test 1",
+              "percentage": 40,
+              "score": 40
+            },
+            {
+              "id": "ASM-MTF5QUQK-923",
+              "name": "Test 2",
+              "percentage": 60,
+              "score": 60
+            },
+            {
+              "id": "ASM-MTIMDU1T-368",
+              "name": "Test 3",
+              "percentage": 50,
+              "score": 50
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 50
+        },
+        {
+          "id": "TOP-MTF5RH25-633",
+          "topicName": "Linear Equations ",
+          "assessments": [
+            {
+              "id": "ASM-MTF5RH25-217",
+              "name": "Test 1",
+              "percentage": 40,
+              "score": 40
+            },
+            {
+              "id": "ASM-MTF5RH25-212",
+              "name": "Test 2",
+              "percentage": 80,
+              "score": 80
+            },
+            {
+              "id": "ASM-MTIMDU1T-708",
+              "name": "Test 3",
+              "percentage": 80,
+              "score": 80
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 66.7
+        },
+        {
+          "id": "TOP-MTIMAT47-180",
+          "topicName": "Plotting Linear Equations",
+          "assessments": [
+            {
+              "id": "ASM-MTIMAT47-364",
+              "name": "Test 1",
+              "percentage": 20,
+              "score": 20
+            },
+            {
+              "id": "ASM-MTIMAT47-272",
+              "name": "Test 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTIMDU1T-382",
+              "name": "Test 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 20
+        },
+        {
+          "id": "TOP-MTIMHO97-391",
+          "topicName": "Prime Numbers",
+          "assessments": [
+            {
+              "id": "ASM-MTIMHO97-405",
+              "name": "Test 1",
+              "percentage": 55,
+              "score": 55
+            },
+            {
+              "id": "ASM-MTIMHO97-661",
+              "name": "Test 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTIMHO97-863",
+              "name": "Test 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 55
+        },
+        {
+          "id": "TOP-MTIMHOU8-327",
+          "topicName": "Order of Operations (BIDMAS)",
+          "assessments": [
+            {
+              "id": "ASM-MTIMHOU9-146",
+              "name": "Test 1",
+              "percentage": 100,
+              "score": 100
+            },
+            {
+              "id": "ASM-MTIMHOU9-308",
+              "name": "Test 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTIMHOU9-397",
+              "name": "Test 3",
+              "percentage": 0
+            }
+          ],
+          "status": "Completed",
+          "averagePercentage": 100
+        },
+        {
+          "id": "TOP-MTIMHQ7E-988",
+          "topicName": "Significant Figures and Estimation",
+          "assessments": [
+            {
+              "id": "ASM-MTIMHQ7E-304",
+              "name": "Test 1",
+              "percentage": 40,
+              "score": 40
+            },
+            {
+              "id": "ASM-MTIMHQ7E-500",
+              "name": "Test 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTIMHQ7E-804",
+              "name": "Test 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 40
+        },
+        {
+          "id": "TOP-MTIMHQRH-255",
+          "topicName": "Ratio and Proportion",
+          "assessments": [
+            {
+              "id": "ASM-MTIMHQRH-359",
+              "name": "Test 1",
+              "percentage": 44,
+              "score": 44
+            },
+            {
+              "id": "ASM-MTIMHQRH-197",
+              "name": "Test 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTIMHQRH-252",
+              "name": "Test 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 44
+        },
+        {
+          "id": "TOP-MTIMHR6J-543",
+          "topicName": "Mixed Problem Solving",
+          "assessments": [
+            {
+              "id": "ASM-MTIMHR6J-649",
+              "name": "Test 1",
+              "percentage": 50,
+              "score": 50
+            },
+            {
+              "id": "ASM-MTIMHR6J-347",
+              "name": "Test 2",
+              "percentage": 0
+            },
+            {
+              "id": "ASM-MTIMHR6J-927",
+              "name": "Test 3",
+              "percentage": 0
+            }
+          ],
+          "status": "In Progress",
+          "averagePercentage": 50
+        }
+      ],
+      "futureTopics": [],
+      "overallAverage": 63.3,
+      "quickParentNote": "Strong progress is evident in Number Sense and Comparing Fractions/Decimals and Fractions, Decimals and Percentages Conversions, while Simplifying Algebraic Expressions and Plotting Linear Equations remains our focus for continued practice.",
+      "sharedWithParent": true,
+      "shareToken": "pr_a74fe16d58f60f9d301f9a14585227f738e8",
+      "sharedAt": "2026-08-30T01:58:48.446Z",
+      "createdAt": "2026-08-30T01:58:48.446Z",
+      "updatedAt": "2026-09-01T12:12:46.052Z"
+    },
+    {
+      "id": "REP-MTWZIKR2-167",
+      "ownerUserId": "usr_949f306083534d63",
+      "studentId": "STU-1788956535190",
+      "subject": "Mathematics",
+      "periodType": "monthly",
+      "periodLabel": "September 2026",
+      "monthYear": "2026-09",
+      "numberOfClasses": 7,
+      "selectedWeeklyReportIds": [],
+      "assessmentColumns": [
+        {
+          "id": "col_1",
+          "name": "Exam 1"
+        },
+        {
+          "id": "col_2",
+          "name": "Exam 2"
+        },
+        {
+          "id": "col_3",
+          "name": "Exam 3"
+        }
+      ],
+      "topics": [],
+      "futureTopics": [],
+      "sharedWithParent": true,
+      "shareToken": "pr_15b2ffc90c13f16a8a070da8ec91c3ee5360",
+      "sharedAt": "2026-09-11T13:21:18.584Z",
+      "createdAt": "2026-09-11T13:21:08.750Z",
+      "updatedAt": "2026-09-11T13:21:18.584Z"
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw_1789214029847_p1hke",
+      "ownerUserId": "test-user",
+      "title": "Algebra 1 Homework: Linear Equations",
+      "studentId": "",
+      "studentName": "Alex Chen",
+      "studentGrade": "Standard",
+      "subject": "Algebra 1",
+      "bookName": "Precalculus 7th Ed",
+      "topics": [
+        {
+          "id": "topic_ppoa",
+          "name": "Linear Equations",
+          "itemCount": 2,
+          "difficulty": "Mixed",
+          "notes": ""
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_1_hkq3",
+          "topicName": "Linear Equations",
+          "questionNumber": 1,
+          "questionText": "Solve for x: 3(x - 4) + 2 = 5(x + 2) - 8.",
+          "subQuestions": [],
+          "points": 4,
+          "difficulty": "Easy",
+          "bookCitation": "Inspired by Precalculus 7th Ed, Ch. 1 Algebraic Foundations",
+          "answer": "x = -3",
+          "stepByStepSolution": "1. Distribute the constants: 3x - 12 + 2 = 5x + 10 - 8.\n2. Combine like terms on both sides: 3x - 10 = 5x + 2.\n3. Subtract 3x from both sides: -10 = 2x + 2.\n4. Subtract 2 from both sides: -12 = 2x.\n5. Divide by 2: x = -3.",
+          "answerSpaceLines": 5
+        },
+        {
+          "id": "q_2_fw9l",
+          "topicName": "Linear Equations",
+          "questionNumber": 2,
+          "questionText": "Solve for x in the literal equation: ax + b = c(x - d). Express your answer in terms of a, b, c, and d.",
+          "subQuestions": [
+            "a) Isolate x",
+            "b) State any necessary constraints on the variables"
+          ],
+          "points": 6,
+          "difficulty": "Challenging",
+          "bookCitation": "Inspired by Precalculus 7th Ed, Ch. 1, Section 1.1 Solving Equations",
+          "answer": "x = -(b + cd) / (a - c)",
+          "stepByStepSolution": "1. Distribute c on the right side: ax + b = cx - cd.\n2. Gather all terms involving x on one side: ax - cx = -b - cd.\n3. Factor out x from the left side: x(a - c) = -(b + cd).\n4. Divide both sides by (a - c) to solve for x: x = -(b + cd) / (a - c).\n5. Constraints: a ≠ c because division by zero is undefined.",
+          "answerSpaceLines": 5
+        }
+      ],
+      "instructions": "Read all questions thoroughly. Show all working steps clearly in the spaces provided. Box your final answers.",
+      "totalPoints": 10,
+      "dateAssigned": "2026-09-12",
+      "dueDate": "2026-09-19",
+      "status": "Assigned",
+      "createdAt": "2026-09-12T11:53:52.403Z",
+      "updatedAt": "2026-09-12T11:53:52.403Z"
+    }
+  ],
+  "settings": [
+    {
+      "adminEmail": "nereljeancalunod@gmail.com",
+      "tutorEmail": "nereljeancalunod@gmail.com",
+      "tutorName": "Teacher Nerel",
+      "businessName": "Engr. Nerel's Academy",
+      "timezone": "Asia/Manila",
+      "currency": "₱",
+      "currencyCode": "PHP",
+      "autoGenerateMeet": true,
+      "defaultDuration": 1,
+      "defaultFee": 350,
+      "defaultHourlyRate": 350,
+      "calendarId": "primary",
+      "ownerUserId": "usr_949f306083534d63"
+    }
+  ]
+}

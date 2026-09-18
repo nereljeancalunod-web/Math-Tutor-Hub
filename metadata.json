@@ -1,0 +1,6 @@
+{
+  "name": "Math Tutor Hub",
+  "description": "Private tutoring management platform featuring multi-subject academic progress tracking, automatic homework maker with Word export, recurring schedule and template duplication, location-based timezone scheduling, and dedicated student portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
